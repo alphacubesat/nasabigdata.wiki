@@ -4,6 +4,11 @@ See our wiki from XISP at http://www.xisp-inc.com/dokuwiki/doku.php
 
 http://data.nasa.gov/api-info/
 
+LINKS: 
+http://ceos.org/data-tools/
+http://idn.ceos.org/
+http://galex.stsci.edu/GR6/#4 2013 data
+http://data.nasa.gov/category/space-science/
 
 API
 
