@@ -12,6 +12,8 @@ http://data.nasa.gov/category/space-science/
 http://glovis.usgs.gov/distribution/ 
 Landsat 8 	NASA,USGS 	2013-02-11 	IN ORBIT 	OLI 	NASA,USGS 	Open 	Link 	http://gcmd.gsfc.nasa.gov/KeywordSearch/Keywords.do?Portal=GCMD&KeywordPath=Parameters|ATMOSPHERE&MetadataType=0&Columns=0&lbnode=mdlb2#maincontent
 
+Only 7 mb: meteorite landing map http://www.analyticbridge.com/profiles/blogs/registered-meteorites-that-has-impacted-on-earth-visualized
+
 API
 
 All API access is over http and starts with:
