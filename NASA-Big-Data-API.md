@@ -4,7 +4,7 @@ See our wiki from XISP at http://www.xisp-inc.com/dokuwiki/doku.php for updates 
 
 http://data.nasa.gov/api-info/
 
-COMING SOON AT: (php, cloudera)
+COMING SOON AT: (php, cloudant)
 http://asteroidtracker.mybluemix.net/ and 
 https://hub.jazz.net/project/creativecommunications/AsteroidTracker/overview
 
