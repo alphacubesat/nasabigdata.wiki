@@ -1,4 +1,4 @@
-See our wiki from XISP at http://www.xisp-inc.com/dokuwiki/doku.php
+See our wiki from XISP at http://www.xisp-inc.com/dokuwiki/doku.php for updates as they are available.
 
 * Looking especially for a 500MB - 7GB in size dataset  civic-based, meaning it must relate to a city or region, and or residents or citizens or a city or region
 
