@@ -4,7 +4,11 @@ See our wiki from XISP at http://www.xisp-inc.com/dokuwiki/doku.php for updates 
 
 http://data.nasa.gov/api-info/
 
-LINKS: 
+COMING SOON AT: (php, cloudera)
+http://asteroidtracker.mybluemix.net/ and 
+https://hub.jazz.net/project/creativecommunications/AsteroidTracker/overview
+
+RESEARCH LINKS: 
 http://ceos.org/data-tools/
 http://idn.ceos.org/
 http://galex.stsci.edu/GR6/#4 2013 data
